@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500&family=Nanum+Myeongjo:wght@400;700&family=Nanum+Brush+Script&family=IM+Fell+English:ital@0;1&display=swap');
+
+:root {
+  --font-display: 'Noto Serif KR', 'Nanum Myeongjo', serif;
+  --font-body: 'Noto Sans KR', sans-serif;
+  --font-latin: 'IM Fell English', serif;
+  --font-brush: 'Nanum Brush Script', cursive;
+}
+
+body {
+  font-family: var(--font-body);
+}
